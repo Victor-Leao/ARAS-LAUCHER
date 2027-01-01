@@ -55,4 +55,4 @@ Java, Android SDK, Android MediaSession, TMDB, Watchmode, Open-Meteo e CoinGecko
 
 Projeto independente e não oficial. Nomes, marcas e elementos visuais de terceiros pertencem aos seus respectivos titulares. Os dados do catálogo e as disponibilidades são fornecidos por TMDB, Watchmode e JustWatch (via TMDB); este projeto não é endossado por essas empresas. A distribuição de recursos de terceiros deve observar suas respectivas licenças.
 
-**Autor:** Victor Lucas Marques Leão.
+**Autor:** Victor Leão.
