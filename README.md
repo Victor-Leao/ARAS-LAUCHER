@@ -2,7 +2,7 @@
 
 > Sua TV, sua identidade.
 
-**Aras Launcher** é um launcher personalizado para Android TV e Google TV, criado por Victor Lucas Marques Leão. O projeto combina uma interface de inspiração gamer com navegação pelo controle remoto, fundos animados e recursos de entretenimento.
+**Aras Launcher** é um launcher personalizado para Android TV e Google TV. O projeto combina uma interface de inspiração gamer com navegação pelo controle remoto, fundos animados e recursos de entretenimento.
 
 ## Funcionalidades
 
